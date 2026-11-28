@@ -1,4 +1,4 @@
-/* EyeCanSee Flatpak page: the style of eyecansee.montinaro.info, with a button. */
+/* EyeCanSee Flatpak page: the style of eyecansee.app, with a button. */
 :root {
   --bg: #f6f8fa;
   --card: #ffffff;
@@ -93,7 +93,7 @@ footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
   pre { white-space: pre-wrap; overflow-wrap: anywhere; } /* the command wraps instead of hiding its end */
   .hero h1 { font-size: 2rem; }
 }
-/* The button of eyecansee.montinaro.info; on a narrow phone it grows to two lines instead of letting the text out. */
+/* The button of eyecansee.app; on a narrow phone it grows to two lines instead of letting the text out. */
 .button {
   display: inline-flex; align-items: center; justify-content: center;
   min-height: 48px; padding: 8px 22px; line-height: 1.3; border-radius: 6px;
