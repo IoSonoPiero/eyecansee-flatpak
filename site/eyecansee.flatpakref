@@ -2,7 +2,7 @@
 Title=EyeCanSee
 Name=io.github.IoSonoPiero.EyeCanSee
 Branch=master
-Url=https://flatpak.montinaro.info/repo/
+Url=https://flatpak.eyecansee.app/repo/
 SuggestRemoteName=eyecansee
 Homepage=https://github.com/IoSonoPiero/eyecansee
 IsRuntime=false

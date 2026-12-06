@@ -2,7 +2,7 @@
 
 The Flatpak repository of [EyeCanSee](https://github.com/IoSonoPiero/eyecansee), an image and video
 viewer, manager and editor, signed by the developer. It is published at
-https://flatpak.montinaro.info. EyeCanSee is not on Flathub.
+https://flatpak.eyecansee.app. EyeCanSee is not on Flathub.
 
 Signing key fingerprint: `11F7D1A7D8D356D2FDE8AC47D54E92F7B64C427D`
 (the public key is in [site/eyecansee-flatpak.gpg](site/eyecansee-flatpak.gpg) and inside the
@@ -10,12 +10,12 @@ Signing key fingerprint: `11F7D1A7D8D356D2FDE8AC47D54E92F7B64C427D`
 
 ## Install
 
-With one click: open https://flatpak.montinaro.info/eyecansee.flatpakref with your software center.
+With one click: open https://flatpak.eyecansee.app/eyecansee.flatpakref with your software center.
 
 From a terminal:
 
 ```
-flatpak install https://flatpak.montinaro.info/eyecansee.flatpakref
+flatpak install https://flatpak.eyecansee.app/eyecansee.flatpakref
 ```
 
 Updates come with `flatpak update` or your software center.
