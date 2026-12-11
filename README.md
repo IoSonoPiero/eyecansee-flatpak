@@ -1,7 +1,7 @@
 # eyecansee-flatpak
 
-The Flatpak repository of [EyeCanSee](https://github.com/IoSonoPiero/eyecansee), an image and video
-viewer, manager and editor, signed by the developer. It is published at
+The Flatpak repository of [EyeCanSee](https://github.com/IoSonoPiero/eyecansee), a viewer and manager for photos, videos, 3D models
+and CAD drawings, with an image editor, signed by the developer. It is published at
 https://flatpak.eyecansee.app. EyeCanSee is not on Flathub.
 
 Signing key fingerprint: `11F7D1A7D8D356D2FDE8AC47D54E92F7B64C427D`

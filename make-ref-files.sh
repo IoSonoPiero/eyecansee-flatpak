@@ -25,6 +25,6 @@ cat > eyecansee.flatpakrepo <<REPO
 Title=EyeCanSee
 Url=$URL
 Homepage=https://github.com/IoSonoPiero/eyecansee
-Comment=Image and video viewer and manager
+Comment=Viewer and manager for photos, videos, 3D models and CAD drawings, with an image editor
 GPGKey=$B64
 REPO
