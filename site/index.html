@@ -25,6 +25,7 @@
 <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
+<script defer src="https://umami.montinaro.info/script.js" data-website-id="552ecd39-0055-48b4-b6a6-65872877a864"></script>
 </head>
 <body>
 <header>
@@ -68,13 +69,17 @@
     <a href="https://github.com/IoSonoPiero/eyecansee">GitHub</a>
     <a href="https://github.com/IoSonoPiero/eyecansee-flatpak">This repository</a>
     <a href="https://github.com/IoSonoPiero/eyecansee/issues">Issues</a>
+    <a href="https://github.com/IoSonoPiero/eyecansee/blob/main/PRIVACY.md">Privacy</a>
   </nav>
 </footer>
 <script>
+// Clicks to install, counted with the visits (PRIVACY.md of EyeCanSee). The link never waits for the counter.
+document.querySelector(".button").addEventListener("click", () => window.umami?.track("flatpak-download"));
 // The Copy button next to the command; without scripts it stays hidden and a click selects the command.
 for (const b of document.querySelectorAll(".copy")) {
   b.hidden = false;
   b.addEventListener("click", async () => {
+    window.umami?.track("flatpak-copy");
     try {
       await navigator.clipboard.writeText(b.previousElementSibling.textContent);
       b.textContent = "Copied";
