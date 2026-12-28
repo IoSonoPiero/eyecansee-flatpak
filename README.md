@@ -1,7 +1,7 @@
 # eyecansee-flatpak
 
 The Flatpak repository of [EyeCanSee](https://github.com/IoSonoPiero/eyecansee), signed by the
-developer and published at https://flatpak.eyecansee.app. EyeCanSee is not on Flathub.
+developer and published at https://flatpak.eyecansee.app.
 
 A multimedia manager for Linux and Windows. One place to manage your photos, videos, 3D models, CAD drawings and PDFs, wherever they are: view, edit, convert and organize them, on computers, disks, servers and phones. Free and open source.
 
